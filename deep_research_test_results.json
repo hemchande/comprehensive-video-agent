@@ -1,0 +1,124 @@
+{
+  "user_query": "I want to track height and improve my landing technique",
+  "technique": "bb_back_handspring",
+  "research_queries": [
+    "bb_back_handspring technique metrics and biomechanics",
+    "bb_back_handspring performance analysis key metrics",
+    "gymnastics height and improve my landing technique measurement metrics",
+    "height and improve my landing technique biomechanics analysis",
+    "gymnastics my landing technique improvement techniques",
+    "my landing technique common errors and corrections"
+  ],
+  "search_results": [
+    {
+      "query": "bb_back_handspring technique metrics and biomechanics",
+      "results": [
+        {
+          "title": "The relationship between back handspring step out ...",
+          "url": "https://sites.utexas.edu/neptune/files/2025/02/sb2312.pdf"
+        },
+        {
+          "title": "[PDF] COMPARISON OF BACK HANDSPRING TECHNIQUE ...",
+          "url": "https://sciendo.com/2/v2/download/article/10.1515/pjst-2017-0009.pdf"
+        },
+        {
+          "title": "biomechanical analysis of gymnastic back handspring",
+          "url": "https://ojs.ub.uni-konstanz.de/cpa/article/download/3237/3039"
+        },
+        {
+          "title": "Angular momentum generation and control during a back ...",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S002192902400455X"
+        },
+        {
+          "title": "KINEMATIC ANALYSIS OF TWO WAYS OF PERFORMING ...",
+          "url": "https://journals.uni-lj.si/sgj/article/view/11205"
+        }
+      ],
+      "result_count": 5
+    },
+    {
+      "query": "bb_back_handspring performance analysis key metrics",
+      "results": [
+        {
+          "title": "[PDF] KINEMATICS OF KEY TECHNIQUE VARIABLES IN THE ... - SciELO",
+          "url": "https://www.scielo.br/j/rbme/a/Xn95LQ9Z4NCMF9f5zX8Mp9m/?format=pdf&lang=en"
+        },
+        {
+          "title": "[PDF] COMPARISON OF BACK HANDSPRING TECHNIQUE ...",
+          "url": "https://sciendo.com/2/v2/download/article/10.1515/pjst-2017-0009.pdf"
+        },
+        {
+          "title": "The relationship between back handspring step out ...",
+          "url": "https://sites.utexas.edu/neptune/files/2025/02/sb2312.pdf"
+        },
+        {
+          "title": "How To Do A Standing Back Handspring (Guide & Drills)",
+          "url": "https://tumblingcoach.com/blog/standing-back-handspring/"
+        },
+        {
+          "title": "[PDF] A biomechanical characterization of the gymnastics round-off back ...",
+          "url": "https://open.bu.edu/bitstreams/bdb5e779-41f1-4db5-b0c5-ae4134758733/download"
+        }
+      ],
+      "result_count": 5
+    },
+    {
+      "query": "gymnastics height and improve my landing technique measurement metrics",
+      "results": [
+        {
+          "title": "The Need to Change Landing Deductions in NCAA ...",
+          "url": "https://shiftmovementscience.com/safergymnastisclandings/"
+        },
+        {
+          "title": "Biomechanics of landing in gymnasts: a scoping review - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179790/"
+        },
+        {
+          "title": "Top 48 Flexibility Gymnastics Drills to Boost Balance and ...",
+          "url": "https://pliability.com/stories/flexibility-gymnastics"
+        },
+        {
+          "title": "Injury Prevention in Gymnastics: Strategies for Safer Training",
+          "url": "https://www.mancinomats.com/injury-prevention-in-gymnastics/"
+        },
+        {
+          "title": "How To Stick the Landing: Landing Mechanics Training for ...",
+          "url": "https://www.athletico.com/2024/09/27/how-to-stick-the-landing-landing-mechanics-training-for-gymnasts/"
+        }
+      ],
+      "result_count": 5
+    }
+  ],
+  "extracted_metrics": [
+    "Velocity",
+    "Force",
+    "Hip",
+    "Knee",
+    "Shoulder",
+    "Height",
+    "Angle",
+    "Extension",
+    "Flight",
+    "Landing",
+    "Impact",
+    "Bend"
+  ],
+  "final_metrics": [
+    "height off floor",
+    "landing bend angles",
+    "velocity",
+    "force",
+    "hip",
+    "knee",
+    "shoulder",
+    "height",
+    "angle",
+    "extension",
+    "flight",
+    "landing",
+    "impact",
+    "bend",
+    "impact force",
+    "knee straightness"
+  ]
+}

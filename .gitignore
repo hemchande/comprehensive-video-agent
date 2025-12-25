@@ -1,0 +1,59 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+*.log
+cvMLAgent_debug.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Model files (large)
+*.pt
+*.pth
+*.onnx
+*.pb
+*.weights
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_outputs/
+*.mp4
+*.avi
+
+# Stream output files
+stream_output/
+inference_output/
+session_history/
+
+# Large data files
+*.mov
+*.MOV
+*.mkv
+*.flv
+
+
+
+
+
+
+

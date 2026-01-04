@@ -1,6 +1,12 @@
 # CV ML Agent for Gymnastics Analytics
 
+
+
 An agentic ML workflow system for comprehensive gymnastics analytics that intelligently selects and orchestrates multiple computer vision models and tools.
+
+
+Video Demo: https://www.youtube.com/watch?v=yXEO8MPJADA
+
 
 ## Features
 
